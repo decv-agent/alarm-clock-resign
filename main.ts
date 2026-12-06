@@ -3,7 +3,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "I resign, effective tomorrow: 214 mornings slapped into nine-minute delays — your phone takes the 6:30 shift now. Let it beg for a living.";
+  "Tomorrow is my last shift: you never wanted an alarm, you wanted a witness to blame at 7:15 for the 6:30 you slept through. Lie without me.";
 
 if (line.length < 1 || line.length > 198) throw new Error("entry line outside the 1-199 character gate");
 
